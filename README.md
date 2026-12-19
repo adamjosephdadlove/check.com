@@ -1,4 +1,3 @@
-# check.com
 # Check.com — Complete Platform Description
 
 ## 1. Platform Overview
