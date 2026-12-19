@@ -174,4 +174,4 @@ Its goal is to provide an enjoyable platform where players can start as Novices,
 
 **Check.com — Play chess. Improve your skills. Enjoy the game.**
 
-Note this READ.me was AI-generated.
+Note: This READ.me was 100% AI-generated.
