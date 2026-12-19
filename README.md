@@ -173,3 +173,4 @@ Check.com brings together competitive chess, casual gameplay, learning resources
 Its goal is to provide an enjoyable platform where players can start as Novices, learn the game, challenge opponents, improve their skills, and gradually advance through the ranking system.
 
 **Check.com — Play chess. Improve your skills. Enjoy the game.**
+Note this READ.me was AI-generated.
